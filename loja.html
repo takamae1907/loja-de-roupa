@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja - Crismon Modas</title>
+    <link rel="icon" href="fotos/favicon.png" type="image/png">
+
+    <link rel="stylesheet" href="loja-style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="filter-overlay" id="filter-overlay"></div>
+    
+    <aside class="filter-sidebar" id="filter-sidebar">
+        <div class="filter-sidebar-header">
+            <h3>Filtrar por</h3>
+            <button class="filter-sidebar-close" id="filter-sidebar-close" aria-label="Fechar filtros">&times;</button>
+        </div>
+        
+        <div class="filter-sidebar-content">
+            <div class="filter-group">
+                
+                <button class="filter-group-toggle" data-target="group-categorias">
+                    <span>Categorias</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                
+                <div class="filter-group-collapse open" id="group-categorias">
+                    <a href="#" class="filter-link active" data-filter="destaques">Ver Todos (Destaques)</a>
+                    <a href="#" class="filter-link" data-filter="saias">Saia</a>
+                    <a href="#" class="filter-link" data-filter="vestidos">Vestidos</a>
+                    <a href="#" class="filter-link" data-filter="blusas">Blusas</a>
+                    <a href="#" class="filter-link" data-filter="fardamentos">Fardamentos</a>
+                    <a href="#" class="filter-link" data-filter="calcas">Calças</a>
+                    <a href="#" class="filter-link" data-filter="saias-longas-midi">Saias longas e midi</a>
+                    <a href="#" class="filter-link" data-filter="conjuntos">Conjuntos</a>
+                    <a href="#" class="filter-link" data-filter="plus">Plus Size</a>
+                    <a href="#" class="filter-link" data-filter="plissado">Plissados</a>
+                </div>
+
+            </div>
+            
+            </div>
+    </aside>
+    <header class="card-nav-container">
+        <nav class="card-nav" id="card-nav">
+            <div class="card-nav-top">
+                <div class="hamburger-menu" id="hamburger-menu" role="button" aria-label="Abrir menu" tabIndex="0">
+                    <div class="hamburger-line"></div>
+                    <div class="hamburger-line"></div>
+                </div>
+                <div class="logo-container">
+                    <a href="index.html" class="nav-logo">
+                        <img src="fotos/logo-removebg-preview.png" alt="Logo Crismon Modas">
+                        <span class="nav-logo-text">Crismon Modas</span>
+                    </a>
+                </div>
+                <div class="nav-icons">
+                    <a href="https://chat.whatsapp.com/BS9jxBn1V2eIzFxjMFlxXG?fbclid=PAZXh0bgNhZW0CMTEAAadpgJFJx9NshdqBFCB9NrVhL5M68yZynr7unGsOEl4Qdg7ms3brQYLnPpvg5Q_aem_YoHqPQW_SD-3Awi7FhzB1Q" target="_blank" class="liquid-button-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Fale Conosco</span>
+                    </a>
+                </div>
+            </div>
+            <div class="card-nav-content" id="card-nav-content" aria-hidden="true">
+                <div class="nav-card" style="background-color: var(--color-light-pink); color: var(--color-text-dark);">
+                    <div class="nav-card-label">Navegação</div>
+                    <div class="nav-card-links">
+                         <a class="nav-card-link" href="index.html">
+                            <i class="fas fa-arrow-right nav-card-link-icon"></i> Início
+                        </a>
+                        <a class="nav-card-link" href="index.html#colecao">
+                            <i class="fas fa-arrow-right nav-card-link-icon"></i> Coleção
+                        </a>
+                        <a class="nav-card-link" href="loja.html">
+                            <i class="fas fa-arrow-right nav-card-link-icon"></i> Loja Principal
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-card" style="background-color: var(--color-beige); color: var(--color-text-dark);">
+                    <div class="nav-card-label">Descubra</div>
+                    <div class="nav-card-links">
+                        <a class="nav-card-link" href="index.html#destaques-carousel">
+                            <i class="fas fa-arrow-right nav-card-link-icon"></i> Destaques
+                        </a>
+                        <a class="nav-card-link" href="index.html#novidades">
+                            <i class="fas fa-arrow-right nav-card-link-icon"></i> Novidades
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-card" style="background-color: var(--color-text-dark); color: var(--color-white);">
+                    <div class="nav-card-label">Contato</div>
+                    <div class="nav-card-links">
+                        <a class="nav-card-link" href="index.html#contato">
+                            <i class="fas fa-arrow-right nav-card-link-icon"></i> Fale Conosco
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="loja" class="product-grid-section">
+            
+            <div class="loja-header">
+                <h2>Nossa Loja</h2>
+                <button class="filter-open-button" id="filter-open-button">
+                    <i class="fas fa-filter"></i> Filtrar
+                </button>
+            </div>
+
+            <div class="product-grid">
+                
+                <div class="product-card" data-category="destaques conjuntos">
+                    <a href="produto.html?id=0801" class="product-card-link" aria-label="Ver detalhes do Macacão Brenda">
+                        <div class="product-image-placeholder" style="background-image: url('fotos/04.jpg');">
+                            </div>
+                    </a>
+                    <div class="product-card-content">
+                        <span class="product-card-label">Cód 0801</span>
+                        <h3>
+                            <a href="produto.html?id=0801" class="product-card-link">Macacão Brenda</a>
+                        </h3>
+                        <p class="product-price">R$ 219,90</p>
+                        <p class="product-installments">em até 3x de R$ 73,30</p>
+                        <div class="product-card-footer">
+                            <div class="product-sizes">
+                                <span class="size-option" aria-label="Tamanho M">M</span>
+                                <span class="size-option" aria-label="Tamanho G">G</span>
+                            </div>
+                            <div class="product-colors">
+                                <span class="color-swatch" style="background-color: #F08080;"></span>
+                                <span class="color-swatch" style="background-color: #98FB98;"></span>
+                                <span class="color-swatch" style="background-color: #000000;"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="destaques vestidos plissado">
+                    <a href="produto.html?id=0755" class="product-card-link" aria-label="Ver detalhes do Vestido com cinto e plissado">
+                        <div class="product-image-placeholder" style="background-image: url('fotos/02.jpg');">
+                             </div>
+                    </a>
+                    <div class="product-card-content">
+                        <span class="product-card-label">Cód 0755</span>
+                        <h3>
+                            <a href="produto.html?id=0755" class="product-card-link">Vestido com cinto e plissado</a>
+                        </h3>
+                        <p class="product-price">R$ 249,90</p>
+                        <p class="product-installments">em até 3x de R$ 83,30</p>
+                        <div class="product-card-footer">
+                            <div class="product-sizes">
+                                <span class="size-option" aria-label="Tamanho Único">U</span>
+                            </div>
+                            <div class="product-colors">
+                                <span class="color-swatch" style="background-color: #B2DFDB;"></span>
+                                <span class="color-swatch" style="background-color: #D2B48C;"></span>
+                                <span class="color-swatch" style="background-color: #FFC0CB;"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="destaques vestidos">
+                    <a href="produto.html?id=0853" class="product-card-link" aria-label="Ver detalhes do Vestido com cinto">
+                        <div class="product-image-placeholder" style="background-image: url('fotos/03.jpg');">
+                             </div>
+                    </a>
+                    <div class="product-card-content">
+                        <span class="product-card-label">Cód 0853</span>
+                        <h3>
+                            <a href="produto.html?id=0853" class="product-card-link">Vestido com cinto</a>
+                        </h3>
+                        <p class="product-price">R$ 199,90</p>
+                        <p class="product-installments">em até 3x de R$ 66,63</p>
+                        <div class="product-card-footer">
+                            <div class="product-sizes">
+                                <span class="size-option" aria-label="Tamanho Único">U</span>
+                            </div>
+                            <div class="product-colors">
+                                <span class="color-swatch" style="background-color: #FFFFE0;"></span>
+                                <span class="color-swatch" style="background-color: #ADD8E6;"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="destaques vestidos">
+                    <a href="produto.html?id=0803" class="product-card-link" aria-label="Ver detalhes do Vestido Longo">
+                        <div class="product-image-placeholder" style="background-image: url('fotos/01.jpg');">
+                             </div>
+                    </a>
+                    <div class="product-card-content">
+                        <span class="product-card-label">Cód 0803</span>
+                        <h3>
+                            <a href="produto.html?id=0803" class="product-card-link">Vestido Longo</a>
+                        </h3>
+                        <p class="product-price">R$ 229,90</p>
+                        <p class="product-installments">em até 3x de R$ 76,63</p>
+                        <div class="product-card-footer">
+                            <div class="product-sizes">
+                                <span class="size-option" aria-label="Tamanho Único">U</span>
+                            </div>
+                            <div class="product-colors">
+                                <span class="color-swatch" style="background-color: #F5F5DC;"></span>
+                                <span class="color-swatch" style="background-color: #DC143C;"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="destaques vestidos plus">
+                    <a href="produto.html?id=0651" class="product-card-link" aria-label="Ver detalhes do Vestido plus Midi">
+                        <div class="product-image-placeholder" style="background-image: url('fotos/16.jpg');">
+                             </div>
+                    </a>
+                    <div class="product-card-content">
+                        <span class="product-card-label">Cód 0651</span>
+                        <h3>
+                            <a href="produto.html?id=0651" class="product-card-link">Vestido plus Midi</a>
+                        </h3>
+                        <p class="product-price">R$ 189,90</p>
+                        <p class="product-installments">em até 3x de R$ 63,30</p>
+                        <div class="product-card-footer">
+                            <div class="product-sizes">
+                                <span class="size-option" aria-label="Tamanho Plus">G1</span>
+                            </div>
+                            <div class="product-colors">
+                                <span class="color-swatch" style="background-color: #000000;"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="destaques vestidos">
+                    <a href="produto.html?id=0700" class="product-card-link" aria-label="Ver detalhes do Vestido Estampado">
+                        <div class="product-image-placeholder" style="background-image: url('fotos/17.jpg');">
+                             </div>
+                    </a>
+                    <div class="product-card-content">
+                        <span class="product-card-label">Cód 0700</span>
+                        <h3>
+                            <a href="produto.html?id=0700" class="product-card-link">Vestido Estampado</a>
+                        </h3>
+                        <p class="product-price">R$ 199,90</p>
+                        <p class="product-installments">em até 3x de R$ 66,63</p>
+                        <div class="product-card-footer">
+                            <div class="product-sizes">
+                                <span class="size-option" aria-label="Tamanho Único">U</span>
+                            </div>
+                            <div class="product-colors">
+                                <span class="color-swatch" style="background-color: #FF4500;"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="destaques vestidos">
+                    <a href="produto.html?id=0757" class="product-card-link" aria-label="Ver detalhes do Vestido Valéria">
+                        <div class="product-image-placeholder" style="background-image: url('fotos/07.jpg');">
+                             </div>
+                    </a>
+                    <div class="product-card-content">
+                        <span class="product-card-label">Cód 0757</span>
+                        <h3>
+                            <a href="produto.html?id=0757" class="product-card-link">Vestido Valéria</a>
+                        </h3>
+                        <p class="product-price">R$ 179,90</p>
+                        <p class="product-installments">em até 3x de R$ 59,96</p>
+                        <div class="product-card-footer">
+                            <div class="product-sizes">
+                                <span class="size-option" aria-label="Tamanho Único">U</span>
+                            </div>
+                            <div class="product-colors">
+                                <span class="color-swatch" style="background-color: #AFEEEE;"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="destaques conjuntos plus saias">
+                    <a href="produto.html?id=1051" class="product-card-link" aria-label="Ver detalhes do Conjunto Saia e Blusa">
+                        <div class="product-image-placeholder" style="background-image: url('fotos/10.jpg');">
+                             </div>
+                    </a>
+                    <div class="product-card-content">
+                        <span class="product-card-label">Cód 1051</span>
+                        <h3>
+                            <a href="produto.html?id=1051" class="product-card-link">Conjunto Saia e Blusa</a>
+                        </h3>
+                        <p class="product-price">R$ 209,90</p>
+                        <p class="product-installments">em até 3x de R$ 69,96</p>
+                        <div class="product-card-footer">
+                            <div class="product-sizes">
+                                <span class="size-option" aria-label="Tamanho M">M</span>
+                                <span class="size-option" aria-label="Tamanho G1">G1</span>
+                                <span class="size-option" aria-label="Tamanho G2">G2</span>
+                            </div>
+                            <div class="product-colors">
+                                <span class="color-swatch" style="background-color: #F5F5DC;"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    
+    <nav class="mobile-dock" id="mobile-dock">
+        <div class="dock-panel" id="dock-panel">
+            <a href="index.html" class="dock-item" data-label="Início">
+                <span class="dock-icon"><i class="fas fa-home"></i></span>
+                <span class="dock-label">Início</span>
+            </a>
+            <a href="index.html#colecao" class="dock-item" data-label="Coleção">
+                <span class="dock-icon"><i class="fas fa-box-archive"></i></span>
+                <span class="dock-label">Coleção</span>
+            </a>
+            <a href="loja.html" class="dock-item" data-label="Loja">
+                <span class="dock-icon"><i class="fas fa-store"></i></span>
+                <span class="dock-label">Loja</span>
+            </a>
+            <a href="index.html#contato" class="dock-item" data-label="Contato">
+                <span class="dock-icon"><i class="fas fa-user"></i></span>
+                <span class="dock-label">Contato</span>
+            </a>
+        </div>
+    </nav>
+
+    <div class="floating-social">
+        <a href="https://chat.whatsapp.com/BS9jxBn1V2eIzFxjMFlxXG?fbclid=PAZXh0bgNhZW0CMTEAAadpgJFJx9NshdqBFCB9NrVhL5M68yZynr7unGsOEl4Qdg7ms3brQYLnPpvg5Q_aem_YoHqPQW_SD-3Awi7FhzB1Q" target="_blank" class="social-icon whatsapp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.instagram.com/crismon.modas?igsh=NzAxeHhoNjlqeTE1" target="_blank" class="social-icon instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Crismon Modas. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="loja-script.js"></script>
+
+</body>
+</html>
